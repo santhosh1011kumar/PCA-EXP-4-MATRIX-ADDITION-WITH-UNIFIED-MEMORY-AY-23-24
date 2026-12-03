@@ -290,7 +290,10 @@ int main(int argc, char **argv)
 ```
 
 ## OUTPUT:
-<img width="740" height="152" alt="image" src="https://github.com/user-attachments/assets/8ffa832a-bf95-45d8-ac4a-36470b96870f" />
+<img width="950" height="347" alt="image" src="https://github.com/user-attachments/assets/ae30a4b7-7b1b-4987-b72b-820de9da9007" />
+
+<img width="913" height="332" alt="image" src="https://github.com/user-attachments/assets/6e441f49-b87a-4c43-a38a-968fc48e9f34" />
+
 
 
 ## RESULT:
